@@ -1,5 +1,5 @@
 // Set this to the business inbox before publishing. Example: 'hello@example.com'
-const BUSINESS_EMAIL = '';
+const zach@itbyzsolutions.com = '';
 
 const menuButton = document.querySelector('.menu-toggle');
 const navigation = document.querySelector('.primary-nav');
