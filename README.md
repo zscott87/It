@@ -8,7 +8,7 @@ Open `index.html` in a browser, or serve the directory with any static web serve
 
 ## Add the logo
 
-Place the provided company logo in this repository as `logo.png`. The header and footer are already configured to display it.
+Place the provided company logo in this repository as `logo.png`. The header and footer are configured to display it automatically.
 
 ## Configure contact requests
 
